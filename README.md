@@ -1,1 +1,1 @@
-Engineer who loves simplicity within complete chaos.
+I train my own neurons
